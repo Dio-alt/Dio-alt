@@ -93,7 +93,7 @@ Sistema de controle de chamados com fila ordenada por urgência, **SLA por prior
 
 `HTML` `CSS` `JavaScript` `localStorage`
 
-🔗 [github.com/Dio-alt/helpdesk-tickets](https://github.com/Dio-alt/helpdesk-tickets)** · 🎮 **Demo:** [dio-alt.github.io/helpdesk-tickets](https://dio-alt.github.io/helpdesk-tickets/)
+🔗 [github.com/Dio-alt/helpdesk-tickets](https://github.com/Dio-alt/helpdesk-tickets) · 🎮 **Demo:** [dio-alt.github.io/helpdesk-tickets](https://dio-alt.github.io/helpdesk-tickets/)
 
 </td>
 <td width="50%" valign="top">
@@ -105,7 +105,7 @@ Monitor de disponibilidade de hosts e portas TCP em Python, **só com a bibliote
 
 `Python` `ICMP` `TCP` `CLI`
 
-🔗 [github.com/Dio-alt/network-monitor](https://github.com/Dio-alt/network-monitor)**
+🔗 [github.com/Dio-alt/network-monitor](https://github.com/Dio-alt/network-monitor)
 
 </td>
 </tr>
@@ -119,7 +119,7 @@ Painel de acompanhamento de requisições do início à entrega: funil por etapa
 
 `HTML` `CSS` `JavaScript` `Canvas`
 
-🔗 [github.com/Dio-alt/followup-compras-dashboard](https://github.com/Dio-alt/followup-compras-dashboard)** · 🎮 **Demo:** [dio-alt.github.io/followup-compras-dashboard](https://dio-alt.github.io/followup-compras-dashboard/)
+🔗 [github.com/Dio-alt/followup-compras-dashboard](https://github.com/Dio-alt/followup-compras-dashboard) · 🎮 **Demo:** [dio-alt.github.io/followup-compras-dashboard](https://dio-alt.github.io/followup-compras-dashboard/)
 
 </td>
 <td width="50%" valign="top">
